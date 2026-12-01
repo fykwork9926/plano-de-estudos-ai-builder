@@ -10,17 +10,24 @@ Entender o que é inteligência artificial, onde ela é utilizada e a diferença
 
 ## 2. O que estudei?
 
-- 
-- 
-- 
+- Inteligência Artificial
+- LLM
+- Machine Learning
+- Deep Learning
+- IA Generativa
+- Agentes 
 
 ## 3. Principais aprendizados
 
 Escreva, com suas próprias palavras, o que entendeu:
 
-- 
-- 
-- 
+- Aprendi que a primeira IA surgiu em 1966 chamada ELIZA. Com o passar do tempo surgiu os seus sucessores, como CHATGPT(2018).
+- Inteligência Artificial precisa de amostras de base de conhecimento para poder identificar um objeto e netre outras.
+    ex: Para treina-la é preciso de dados, porém, no início a IA não saberá identificar uma imagem quando for pedir à ela pois
+        não sabe dizer o que seria o item. Com isso, é preciso passar parâmetros ou tokens para descrever o tipo de item que deseja
+- Aprendi que a IA pode ajustar de acordo com os parâmetros do usuário, ou seja, aprende ao longo do tempo o que e o tipo de conteúdos
+  que o usuário deseja. Com isso, ela melhora e aprende de acordo com as exigências de quem às usam.
+- A IA Generativa de a capacidade gerar imagens, audios, videos, sites e textos de acordo com as instruções do usuário.
 
 ## 4. Exercícios e prática
 
